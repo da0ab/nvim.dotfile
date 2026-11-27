@@ -81,7 +81,7 @@ sc    — /* */
 sx    — /* ---- ---- */
 
 sq    — «»
-det   — <details><summary>Вокруз текста без заголовка
+det   — <details><summary>Вокруг текста без заголовка
 sum   — <details><summary>Вокруг заголовка
 
 ```
