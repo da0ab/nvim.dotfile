@@ -1,4 +1,0 @@
-return {
-
-	"yorumicolors/yorumi.nvim",
-}
