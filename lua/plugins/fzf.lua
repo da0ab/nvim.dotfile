@@ -4,12 +4,12 @@ return {
 	config = function()
 		require("fzf-lua").setup()
 
-		vim.keymap.set("n", "<leader>fz", "<cmd>FzfLua files<cr>", { silent = true, desc = "Найти файлы" })
+		vim.keymap.set("n", "<leader>ff", "<cmd>FzfLua files<cr>", { silent = true, desc = "Найти файлы" })
 		vim.keymap.set(
 			"n",
 			"<leader>fg",
 			"<cmd>FzfLua live_grep<cr>",
-			{ silent = true, desc = "Поиск по тексту" }
+			{ silent = true, desc = "Поиск по тексту в файлах" }
 		)
 		vim.keymap.set(
 			"n",
@@ -17,6 +17,5 @@ return {
 			"<cmd>FzfLua buffers<cr>",
 			{ silent = true, desc = "Открытые буферы" }
 		)
-		vim.keymap.set("n", "<leader>fh", "<cmd>FzfLua help_tags<cr>", { silent = true, desc = "Помощь" })
 	end,
 }
