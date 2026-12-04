@@ -14,12 +14,17 @@ my nvim
 ##  Базовые клавиши
 
 ```
+<Space>a    — выделить все и скопировать сразум
 <Space>s    — сохранить
 <Space>sv   — вертикальный сплит
 <Space>sh   — горизонтальный сплит
 <Space>st   — терминал в сплите
 <Space>n    — nnn   
-<Space>rr   — поиск замена   
+<Space>n    — nnn   
+<Space>z    — замена в файлек
+rSpace>ff   — поиск замена  
+<Space>m    — оборачивание тегами 
+<Space>cl   - html клинер
 <Space>j    — PageDown
 <Space>k    — PageUp
 <Space>2    — выделить строку без пробелов
@@ -47,7 +52,6 @@ bbb   — <b>
 ii    — <em>
 iii   — <i>
 pp    — <p>
-ddd   — <div>
 
 s1    — <h1>
 s2    — <h2>
@@ -57,7 +61,8 @@ s5    — <h5>
 s6    — <h6>
 s2t   — <h2 class="title">
 
-sd    — <div class="">
+sd    — <div>
+sdd   — <div class="">
 se    — <section>
 sec   — <section class="main">
 sp    — <span>
@@ -124,6 +129,7 @@ sum   — <details><summary>Вокруг заголовка
 \-    –
 \ve   — ?v=0.0.1
 ```
+
 
 ## Скрипт  установки 
 
